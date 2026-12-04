@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaique — dev & notas</title>
+<meta name="description" content="Portfólio e caderno de notas de Kaique.">
+<script>
+  // aplica o tema antes de pintar, evitando "flash"
+  (function(){var t=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro');document.documentElement.dataset.tema=t;})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progresso" aria-hidden="true"></div>
+<header class="topo">
+  <a class="marca" href="#/" id="marca">kaique<span>/</span></a>
+  <nav>
+    <a href="#/artigos" data-nav="artigos">artigos</a>
+    <a href="#/projetos" data-nav="projetos">projetos</a>
+    <a href="#/sobre" data-nav="sobre">sobre</a>
+    <button id="tema" aria-label="Alternar tema" title="Alternar tema"></button>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="rodape">
+  <p id="rodape"></p>
+</footer>
+<script src="md.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

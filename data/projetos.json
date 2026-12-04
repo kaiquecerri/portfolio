@@ -1,0 +1,26 @@
+[
+  {
+    "nome": "Projeto Exemplo 1",
+    "descricao": "Descreva em uma ou duas frases o problema que ele resolve e o que você aprendeu.",
+    "tecnologias": ["java", "spring"],
+    "demo": "",
+    "codigo": "https://github.com/",
+    "destaque": true
+  },
+  {
+    "nome": "Projeto Exemplo 2",
+    "descricao": "Outro projeto. Marque \"destaque\": true para aparecer na página inicial.",
+    "tecnologias": ["javascript", "api"],
+    "demo": "https://example.com",
+    "codigo": "https://github.com/",
+    "destaque": true
+  },
+  {
+    "nome": "Projeto Exemplo 3",
+    "descricao": "Projetos sem destaque aparecem só na página de projetos.",
+    "tecnologias": ["python"],
+    "demo": "",
+    "codigo": "https://github.com/",
+    "destaque": false
+  }
+]

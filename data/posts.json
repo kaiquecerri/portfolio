@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "bem-vindo-ao-caderno",
+    "titulo": "Bem-vindo ao caderno",
+    "data": "2026-12-04",
+    "resumo": "Por que este site existe e como adicionar seus próprios artigos em Markdown.",
+    "tags": ["meta", "markdown"]
+  },
+  {
+    "slug": "debug-sem-sofrer",
+    "titulo": "Debugar sem sofrer: um roteiro de 5 passos",
+    "data": "2026-11-20",
+    "resumo": "O método que uso para achar bugs em minutos em vez de horas.",
+    "tags": ["carreira", "debug"]
+  },
+  {
+    "slug": "git-que-eu-queria-ter-aprendido-antes",
+    "titulo": "O Git que eu queria ter aprendido antes",
+    "data": "2026-10-08",
+    "resumo": "Cinco comandos que resolvem 90% dos apuros do dia a dia.",
+    "tags": ["git", "ferramentas"]
+  }
+]

@@ -1,16 +1,22 @@
 {
-  "nome": "Kaique",
-  "titulo": "desenvolvedor & caderno de notas",
-  "apresentacao": "Eu construo software e <mark>anoto o que aprendo</mark> pelo caminho.",
-  "sobreCurto": "Aqui ficam meus projetos e os textos onde eu tento explicar, com palavras simples, coisas que demorei para entender.",
+  "nome": "Kaique Cerri",
+  "titulo": "Desenvolvedor Full Stack",
+  "apresentacao": "Desenvolvo do <mark>banco de dados à interface</mark> e registro o que aprendo no caminho.",
+  "sobreCurto": "Estudo Análise e Desenvolvimento de Sistemas, moro em Barueri-SP e busco minha próxima oportunidade. Aqui ficam meus projetos e os textos onde explico, com palavras simples, o que venho aprendendo.",
   "sobre": [
-    "Olá! Eu sou o Kaique. Troque este texto pela sua história: o que você faz, o que te move e o que está estudando agora.",
-    "Escrevo artigos para **fixar o que aprendo** e, de quebra, ajudar quem está no mesmo caminho. Pode editar tudo em `data/site.json`.",
-    "Quer conversar? Use um dos links abaixo."
+    "Olá! Eu sou o Kaique Cerri, desenvolvedor Full Stack de Barueri-SP. Gosto de construir aplicações de ponta a ponta: de APIs REST com autenticação e integração com serviços de terceiros (como Mercado Pago e OpenStreetMap) até a interface em React.",
+    "## Stack",
+    "JavaScript, TypeScript, Python e Java. Node.js, Express, Django, Celery e Redis no back-end. React, Vue.js, Vite e Tailwind no front-end. MySQL para dados. Git, Docker, Linux, Railway e Vercel no dia a dia.",
+    "## Trajetória",
+    "Cursando **Tecnologia em Análise e Desenvolvimento de Sistemas** na Fatec Carapicuíba (2026–2028). Sou técnico em Informática para Internet pela FIEB e fui estagiário de tecnologia na Secretaria de Inovação e Tecnologia de Barueri. Em 2026 atuei como Full Stack Developer em um projeto de mensageria SMS/RCS (Django, Celery, Redis e Vue.js), encerrado pela descontinuação do projeto.",
+    "Uso ferramentas de IA com frequência para acelerar pesquisa, depuração, testes e protótipos, sem abrir mão de entender o que o código faz.",
+    "## Agora",
+    "Estudando e buscando oportunidade de emprego. Aceito trabalho **remoto** ou presencial em Barueri e região de São Paulo.",
+    "Escrevo artigos para **fixar o que aprendo** e ajudar quem está no mesmo caminho. Quer conversar? Use um dos links abaixo."
   ],
   "links": [
-    { "nome": "GitHub", "url": "https://github.com/" },
-    { "nome": "LinkedIn", "url": "https://www.linkedin.com/" },
-    { "nome": "E-mail", "url": "mailto:seu@email.com" }
+    { "nome": "GitHub", "url": "https://github.com/kaiquecerri" },
+    { "nome": "LinkedIn", "url": "https://www.linkedin.com/in/kaique-cerri-fialho/" },
+    { "nome": "E-mail", "url": "mailto:kaiquecerrifialho1@gmail.com" }
   ]
 }

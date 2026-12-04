@@ -1,26 +1,50 @@
 [
   {
-    "nome": "Projeto Exemplo 1",
-    "descricao": "Descreva em uma ou duas frases o problema que ele resolve e o que você aprendeu.",
-    "tecnologias": ["java", "spring"],
+    "nome": "Cash Manager",
+    "descricao": "Aplicação full-stack de gestão financeira. Front-end e back-end independentes, autenticação com JWT, senhas criptografadas, rotas RESTful e TypeScript nas duas pontas.",
+    "tecnologias": ["react", "typescript", "node.js", "express", "mysql", "jwt"],
     "demo": "",
-    "codigo": "https://github.com/",
+    "codigo": "https://github.com/kaiquecerri/cashmanager",
     "destaque": true
   },
   {
-    "nome": "Projeto Exemplo 2",
-    "descricao": "Outro projeto. Marque \"destaque\": true para aparecer na página inicial.",
-    "tecnologias": ["javascript", "api"],
-    "demo": "https://example.com",
-    "codigo": "https://github.com/",
+    "nome": "Sport Agora",
+    "descricao": "Plataforma para buscar e gerenciar arenas esportivas. Pagamentos validados com Mercado Pago, mapa em tempo real com OpenStreetMap, painel administrativo e deploy no Railway.",
+    "tecnologias": ["node.js", "express", "ejs", "mysql", "mvc"],
+    "demo": "",
+    "codigo": "https://github.com/SportAgora/SportAgoraWebSite",
     "destaque": true
   },
   {
-    "nome": "Projeto Exemplo 3",
-    "descricao": "Projetos sem destaque aparecem só na página de projetos.",
-    "tecnologias": ["python"],
+    "nome": "URL Shortener",
+    "descricao": "Encurtador de URLs feito com Django.",
+    "tecnologias": ["python", "django"],
     "demo": "",
-    "codigo": "https://github.com/",
+    "codigo": "https://github.com/kaiquecerri/url-shortner",
+    "destaque": true
+  },
+  {
+    "nome": "Ticket Service System",
+    "descricao": "Aplicação web para gerenciar atendimentos ao cliente baseados em tickets.",
+    "tecnologias": ["react", "vite", "javascript"],
+    "demo": "",
+    "codigo": "https://github.com/kaiquecerri/ticket-service",
+    "destaque": false
+  },
+  {
+    "nome": "Barueri Eco Quest",
+    "descricao": "Jogo educativo sobre limpeza urbana e conscientização ambiental.",
+    "tecnologias": ["gamemaker"],
+    "demo": "",
+    "codigo": "https://github.com/kaiquecerri/Barueri-Eco-Quest",
+    "destaque": false
+  },
+  {
+    "nome": "Python Automation",
+    "descricao": "Projetos de automação, análise de dados e aplicações de IA em Python.",
+    "tecnologias": ["python", "pandas", "jupyter"],
+    "demo": "",
+    "codigo": "https://github.com/kaiquecerri/python-automation-training",
     "destaque": false
   }
 ]

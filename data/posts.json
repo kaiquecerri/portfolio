@@ -1,23 +1,16 @@
 [
   {
-    "slug": "bem-vindo-ao-caderno",
-    "titulo": "Bem-vindo ao caderno",
+    "slug": "mercado-pago-no-sport-agora",
+    "titulo": "Aceitando pagamentos com Mercado Pago no Sport Agora",
     "data": "2026-12-04",
-    "resumo": "Por que este site existe e como adicionar seus próprios artigos em Markdown.",
-    "tags": ["meta", "markdown"]
+    "resumo": "Checkout Pro, confirmação no servidor e o susto que me ensinou o valor do webhook.",
+    "tags": ["node.js", "pagamentos", "api"]
   },
   {
-    "slug": "debug-sem-sofrer",
-    "titulo": "Debugar sem sofrer: um roteiro de 5 passos",
-    "data": "2026-11-20",
-    "resumo": "O método que uso para achar bugs em minutos em vez de horas.",
-    "tags": ["carreira", "debug"]
-  },
-  {
-    "slug": "git-que-eu-queria-ter-aprendido-antes",
-    "titulo": "O Git que eu queria ter aprendido antes",
-    "data": "2026-10-08",
-    "resumo": "Cinco comandos que resolvem 90% dos apuros do dia a dia.",
-    "tags": ["git", "ferramentas"]
+    "slug": "autenticacao-jwt-cash-manager",
+    "titulo": "Autenticação com JWT e bcrypt: como fiz no Cash Manager",
+    "data": "2026-12-02",
+    "resumo": "Hash de senha, token assinado, middleware de proteção e o que eu faria diferente hoje.",
+    "tags": ["node.js", "seguranca", "jwt"]
   }
 ]

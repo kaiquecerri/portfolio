@@ -29,7 +29,7 @@
       } else if (/^(#{1,4})\s+(.*)/.test(l)) {
         const [, h, t] = l.match(/^(#{1,4})\s+(.*)/);
         const n = h.length, id = slug(t);
-        if (n === 2) toc.push({ id, t });
+        if (n === 2) toc.push({ id, t: t.replace(/[`*]/g, '') });
         out.push(`<h${n} id="${id}">${inline(t)}<a class="ancora" href="#/artigo/${'__SLUG__'}#${id}" data-ancora="${id}">#</a></h${n}>`);
         i++;
       } else if (/^---+\s*$/.test(l)) { out.push('<hr>'); i++; }
@@ -37,6 +37,13 @@
         const buf = [];
         while (i < lines.length && /^>\s?/.test(lines[i])) buf.push(lines[i++].replace(/^>\s?/, ''));
         out.push('<blockquote>' + inline(buf.join(' ')) + '</blockquote>');
+      } else if (/^\|.*\|\s*$/.test(l) && /^\|[\s:|-]+\|\s*$/.test(lines[i + 1] || '')) { // tabela
+        const cells = r => r.trim().replace(/^\||\|$/g, '').split('|').map(c => inline(c.trim()));
+        const head = cells(l); i += 2;
+        const rows = [];
+        while (i < lines.length && /^\|.*\|\s*$/.test(lines[i])) rows.push(cells(lines[i++]));
+        out.push('<div class="tabela"><table><thead><tr>' + head.map(c => `<th>${c}</th>`).join('') + '</tr></thead><tbody>' +
+          rows.map(r => '<tr>' + r.map(c => `<td>${c}</td>`).join('') + '</tr>').join('') + '</tbody></table></div>');
       } else if (/^\s*([-*]|\d+\.)\s+/.test(l)) {
         const ord = /^\s*\d+\./.test(l), buf = [];
         while (i < lines.length && /^\s*([-*]|\d+\.)\s+/.test(lines[i]))
@@ -45,7 +52,7 @@
       } else if (!l.trim()) { i++; }
       else {
         const buf = [];
-        while (i < lines.length && lines[i].trim() && !/^(```|#{1,4}\s|>|---+\s*$|\s*([-*]|\d+\.)\s+)/.test(lines[i])) buf.push(lines[i++]);
+        while (i < lines.length && lines[i].trim() && !/^(```|#{1,4}\s|>|\||---+\s*$|\s*([-*]|\d+\.)\s+)/.test(lines[i])) buf.push(lines[i++]);
         out.push('<p>' + inline(buf.join(' ')) + '</p>');
       }
     }

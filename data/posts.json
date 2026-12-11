@@ -1,86 +1,145 @@
 [
   {
+    "slug": "sport-agora-rewrite",
+    "titulo": "Reescrevi o Sport Agora do zero: FastAPI, Vue e AWS",
+    "data": "2026-12-11",
+    "resumo": "Por que reescrevi o projeto, as decisões que mais me ensinaram e o que ainda não verifiquei.",
+    "tags": [
+      "python",
+      "fastapi",
+      "vue",
+      "sport agora",
+      "aws"
+    ]
+  },
+  {
     "slug": "validando-cpf-do-zero",
     "titulo": "Validando CPF do zero: o algoritmo por trás dos dígitos",
     "data": "2026-12-07",
     "resumo": "Como os dois dígitos verificadores são calculados e a função que usei no Sport Agora.",
-    "tags": ["javascript", "sport agora", "algoritmos"]
+    "tags": [
+      "javascript",
+      "sport agora",
+      "algoritmos"
+    ]
   },
   {
     "slug": "emails-nodemailer-ativacao-de-conta",
     "titulo": "E-mails de ativação de conta com Nodemailer e JWT",
     "data": "2026-12-07",
     "resumo": "O fluxo de ativação e redefinição de senha do Sport Agora, e três melhorias que eu faria hoje.",
-    "tags": ["node.js", "sport agora", "seguranca"]
+    "tags": [
+      "node.js",
+      "sport agora",
+      "seguranca"
+    ]
   },
   {
     "slug": "express-validator-cadastro",
     "titulo": "Validando formulários no servidor com express-validator",
     "data": "2026-12-07",
     "resumo": "Regras declarativas, validadores customizados e a armadilha do cálculo de idade mínima.",
-    "tags": ["node.js", "sport agora", "validacao"]
+    "tags": [
+      "node.js",
+      "sport agora",
+      "validacao"
+    ]
   },
   {
     "slug": "upload-de-imagens-multer",
     "titulo": "Upload de imagens com Multer: limites, filtro e o que reforçar",
     "data": "2026-12-07",
     "resumo": "Como recebo fotos de evento e perfil no Sport Agora sem confiar em quem envia.",
-    "tags": ["node.js", "sport agora", "seguranca"]
+    "tags": [
+      "node.js",
+      "sport agora",
+      "seguranca"
+    ]
   },
   {
     "slug": "react-context-cash-manager",
     "titulo": "Context API e hooks no Cash Manager (React + TypeScript)",
     "data": "2026-12-07",
     "resumo": "Saldo sincronizado em toda a tela, hook com erro claro e leitura do JWT no front-end.",
-    "tags": ["react", "typescript", "cash manager"]
+    "tags": [
+      "react",
+      "typescript",
+      "cash manager"
+    ]
   },
   {
     "slug": "encurtador-de-urls-django",
     "titulo": "Encurtador de URLs com Django: do modelo ao deploy",
     "data": "2026-12-07",
     "resumo": "Modelo, views, redirecionamento, build.sh e uma falha de controle de acesso que encontrei.",
-    "tags": ["python", "django", "seguranca"]
+    "tags": [
+      "python",
+      "django",
+      "seguranca"
+    ]
   },
   {
     "slug": "variaveis-de-ambiente-dotenv",
     "titulo": "Variáveis de ambiente e .env: segredos fora do GitHub",
     "data": "2026-12-07",
     "resumo": "Como uso dotenv nos meus projetos, como definir variáveis no Windows e o erro do segredo padrão.",
-    "tags": ["node.js", "seguranca", "windows"]
+    "tags": [
+      "node.js",
+      "seguranca",
+      "windows"
+    ]
   },
   {
     "slug": "mysql-com-docker-windows",
     "titulo": "MySQL com Docker para os meus projetos locais",
     "data": "2026-12-07",
     "resumo": "Um contêiner em segundos, volume para os dados e duas lições de modelagem do Cash Manager.",
-    "tags": ["mysql", "docker", "cash manager"]
+    "tags": [
+      "mysql",
+      "docker",
+      "cash manager"
+    ]
   },
   {
     "slug": "git-crlf-windows",
     "titulo": "\"LF will be replaced by CRLF\": o que o Git está te dizendo no Windows",
     "data": "2026-12-07",
     "resumo": "Por que o aviso aparece, quando ele quebra um deploy e como resolver de vez com .gitattributes.",
-    "tags": ["windows", "git"]
+    "tags": [
+      "windows",
+      "git"
+    ]
   },
   {
     "slug": "atalhos-windows-powertoys",
     "titulo": "Atalhos do Windows e PowerToys que aceleram quem programa",
     "data": "2026-12-07",
     "resumo": "Os atalhos nativos e as ferramentas do PowerToys que mais uso no dia a dia.",
-    "tags": ["windows", "produtividade"]
+    "tags": [
+      "windows",
+      "produtividade"
+    ]
   },
   {
     "slug": "mercado-pago-no-sport-agora",
     "titulo": "Aceitando pagamentos com Mercado Pago no Sport Agora",
     "data": "2026-12-04",
     "resumo": "Checkout Pro, confirmação no servidor e o susto que me ensinou o valor do webhook.",
-    "tags": ["node.js", "sport agora", "pagamentos"]
+    "tags": [
+      "node.js",
+      "sport agora",
+      "pagamentos"
+    ]
   },
   {
     "slug": "autenticacao-jwt-cash-manager",
     "titulo": "Autenticação com JWT e bcrypt: como fiz no Cash Manager",
     "data": "2026-12-02",
     "resumo": "Hash de senha, token assinado, middleware de proteção e o que eu faria diferente hoje.",
-    "tags": ["node.js", "cash manager", "jwt"]
+    "tags": [
+      "node.js",
+      "cash manager",
+      "jwt"
+    ]
   }
 ]

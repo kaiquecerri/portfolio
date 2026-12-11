@@ -2,31 +2,55 @@
   {
     "nome": "Cash Manager",
     "descricao": "Aplicação full-stack de gestão financeira. Front-end e back-end independentes, autenticação com JWT, senhas criptografadas, rotas RESTful e TypeScript nas duas pontas.",
-    "tecnologias": ["react", "typescript", "node.js", "express", "mysql", "jwt"],
+    "tecnologias": [
+      "react",
+      "typescript",
+      "node.js",
+      "express",
+      "mysql",
+      "jwt"
+    ],
     "demo": "",
     "codigo": "https://github.com/kaiquecerri/cashmanager",
     "destaque": true
   },
   {
     "nome": "Sport Agora",
-    "descricao": "Plataforma para buscar e gerenciar arenas esportivas. Pagamentos validados com Mercado Pago, mapa em tempo real com OpenStreetMap, painel administrativo e deploy no Railway.",
-    "tecnologias": ["node.js", "express", "ejs", "mysql", "mvc"],
-    "demo": "",
-    "codigo": "https://github.com/SportAgora/SportAgoraWebSite",
+    "descricao": "Plataforma para encontrar, organizar e se inscrever em eventos esportivos: ingressos com QR code, lista de espera, check-in offline e interface em três idiomas. Reescrita completa de um projeto de equipe, com FastAPI, Vue 3, PostgreSQL, Docker e deploy na AWS.",
+    "tecnologias": [
+      "fastapi",
+      "python",
+      "vue",
+      "typescript",
+      "postgresql",
+      "docker",
+      "aws"
+    ],
+    "demo": "https://sportagora-cerri.duckdns.org",
+    "codigo": "https://github.com/kaiquecerri/sportagora-rewrite",
     "destaque": true
   },
   {
     "nome": "URL Shortener",
-    "descricao": "Encurtador de URLs feito com Django.",
-    "tecnologias": ["python", "django"],
-    "demo": "",
+    "descricao": "Encurtador de URLs com Django: cadastro e login, links com slug personalizado e cada usuário gerencia só os seus.",
+    "tecnologias": [
+      "python",
+      "django",
+      "tailwind",
+      "postgresql"
+    ],
+    "demo": "https://url-shortner-rm9t.onrender.com/",
     "codigo": "https://github.com/kaiquecerri/url-shortner",
     "destaque": true
   },
   {
     "nome": "Ticket Service System",
     "descricao": "Aplicação web para gerenciar atendimentos ao cliente baseados em tickets.",
-    "tecnologias": ["react", "vite", "javascript"],
+    "tecnologias": [
+      "react",
+      "vite",
+      "javascript"
+    ],
     "demo": "",
     "codigo": "https://github.com/kaiquecerri/ticket-service",
     "destaque": false
@@ -34,7 +58,9 @@
   {
     "nome": "Barueri Eco Quest",
     "descricao": "Jogo educativo sobre limpeza urbana e conscientização ambiental.",
-    "tecnologias": ["gamemaker"],
+    "tecnologias": [
+      "gamemaker"
+    ],
     "demo": "",
     "codigo": "https://github.com/kaiquecerri/Barueri-Eco-Quest",
     "destaque": false
@@ -42,7 +68,11 @@
   {
     "nome": "Python Automation",
     "descricao": "Projetos de automação, análise de dados e aplicações de IA em Python.",
-    "tecnologias": ["python", "pandas", "jupyter"],
+    "tecnologias": [
+      "python",
+      "pandas",
+      "jupyter"
+    ],
     "demo": "",
     "codigo": "https://github.com/kaiquecerri/python-automation-training",
     "destaque": false

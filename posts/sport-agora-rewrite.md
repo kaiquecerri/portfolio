@@ -64,7 +64,7 @@ São cerca de **640 testes no back-end, com cobertura acima de 95%**, e uns 60 n
 
 ## O que eu não verifiquei
 
-Faço questão de listar isso no README do projeto, e repito aqui. Foram verificados com testes automatizados, build e execução local. **Não foram testados contra serviços reais**: o checkout, o webhook e o estorno do Mercado Pago (só com transporte simulado e o provedor `fake`), o envio de e-mail de verdade (usei o Mailpit), a leitura de QR pela câmera em celular e o domínio de e-mail com SPF/DKIM.
+Faço questão de listar isso no README do projeto, e repito aqui. Foram verificados com testes automatizados, build e execução local. **Não foram testados contra serviços reais**: o checkout, o webhook e o estorno do Mercado Pago (só com transporte simulado e o provedor `fake`), o envio de e-mail de verdade (usei o Mailpit) e o domínio de e-mail com SPF/DKIM.
 
 Também há limitações assumidas: o "robô moderador" de fotos é uma **heurística simples de tom de pele, não inteligência artificial**, e os e-mails enviados pelo servidor existem só em português.
 

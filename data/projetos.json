@@ -1,6 +1,6 @@
 [
   {
-    "nome": "Cash Manager",
+    "nome": "InvestiGato",
     "descricao": "Aplicação full-stack de gestão financeira. Front-end e back-end independentes, autenticação com JWT, senhas criptografadas, rotas RESTful e TypeScript nas duas pontas.",
     "tecnologias": [
       "react",
@@ -11,7 +11,7 @@
       "jwt"
     ],
     "demo": "",
-    "codigo": "https://github.com/kaiquecerri/cashmanager",
+    "codigo": "https://github.com/kaiquecerri/investigato",
     "destaque": true
   },
   {

@@ -1,4 +1,4 @@
-Meus projetos de back-end (Cash Manager e Sport Agora) usam MySQL. Instalar o MySQL no Windows, com serviço, instalador e configurações, funciona, mas deixa o computador cheio de coisa. Hoje prefiro rodar o banco em um **contêiner Docker**: sobe em segundos, some sem deixar rastro e fica igual ao ambiente de produção.
+Meus projetos de back-end (InvestiGato e Sport Agora) usam MySQL. Instalar o MySQL no Windows, com serviço, instalador e configurações, funciona, mas deixa o computador cheio de coisa. Hoje prefiro rodar o banco em um **contêiner Docker**: sobe em segundos, some sem deixar rastro e fica igual ao ambiente de produção.
 
 ## Pré-requisito
 
@@ -32,7 +32,7 @@ Se você já tem um MySQL instalado usando a 3306, troque para `-p 3307:3306` e 
 
 ## Criando as tabelas
 
-O Cash Manager tem um `script.sql` que cria o banco e as tabelas. Copie para dentro do contêiner e execute:
+O InvestiGato tem um `script.sql` que cria o banco e as tabelas. Copie para dentro do contêiner e execute:
 
 ```powershell
 docker cp backend\config\script.sql mysql-dev:/script.sql
@@ -41,7 +41,7 @@ docker exec -i mysql-dev sh -c 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD" < /script.
 
 Copiar o arquivo antes evita problemas de codificação ao redirecionar texto pelo PowerShell.
 
-## Duas lições do esquema do Cash Manager
+## Duas lições do esquema do InvestiGato
 
 Ao modelar, aprendi duas coisas que valem para qualquer sistema financeiro:
 

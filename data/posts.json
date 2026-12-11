@@ -58,13 +58,13 @@
   },
   {
     "slug": "react-context-cash-manager",
-    "titulo": "Context API e hooks no Cash Manager (React + TypeScript)",
+    "titulo": "Context API e hooks no InvestiGato (React + TypeScript)",
     "data": "2026-12-07",
     "resumo": "Saldo sincronizado em toda a tela, hook com erro claro e leitura do JWT no front-end.",
     "tags": [
       "react",
       "typescript",
-      "cash manager"
+      "investigato"
     ]
   },
   {
@@ -93,11 +93,11 @@
     "slug": "mysql-com-docker-windows",
     "titulo": "MySQL com Docker para os meus projetos locais",
     "data": "2026-12-07",
-    "resumo": "Um contêiner em segundos, volume para os dados e duas lições de modelagem do Cash Manager.",
+    "resumo": "Um contêiner em segundos, volume para os dados e duas lições de modelagem do InvestiGato.",
     "tags": [
       "mysql",
       "docker",
-      "cash manager"
+      "investigato"
     ]
   },
   {
@@ -133,12 +133,12 @@
   },
   {
     "slug": "autenticacao-jwt-cash-manager",
-    "titulo": "Autenticação com JWT e bcrypt: como fiz no Cash Manager",
+    "titulo": "Autenticação com JWT e bcrypt: como fiz no InvestiGato",
     "data": "2026-12-02",
     "resumo": "Hash de senha, token assinado, middleware de proteção e o que eu faria diferente hoje.",
     "tags": [
       "node.js",
-      "cash manager",
+      "investigato",
       "jwt"
     ]
   }

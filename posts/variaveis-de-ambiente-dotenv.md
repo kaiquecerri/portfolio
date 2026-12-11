@@ -1,4 +1,4 @@
-Em quase todo projeto que fiz, há valores que **não podem ir para o GitHub**: o segredo do JWT no Cash Manager, o token do Mercado Pago no Sport Agora, a senha do banco. A solução padrão são as **variáveis de ambiente**. Neste artigo mostro como usá-las no Windows, onde o jeito de definir é diferente do tutorial típico de Linux.
+Em quase todo projeto que fiz, há valores que **não podem ir para o GitHub**: o segredo do JWT no InvestiGato, o token do Mercado Pago no Sport Agora, a senha do banco. A solução padrão são as **variáveis de ambiente**. Neste artigo mostro como usá-las no Windows, onde o jeito de definir é diferente do tutorial típico de Linux.
 
 ## O jeito mais simples: arquivo `.env`
 
@@ -18,7 +18,7 @@ require('dotenv').config();
 const secret = process.env.JWT_SECRET;
 ```
 
-O Cash Manager faz exatamente isso. A regra mais importante vem agora:
+O InvestiGato faz exatamente isso. A regra mais importante vem agora:
 
 ## O `.env` NUNCA vai para o Git
 

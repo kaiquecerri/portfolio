@@ -1,4 +1,4 @@
-O Cash Manager é uma aplicação de gestão financeira com front-end em React + TypeScript e back-end em Node.js + Express, separados e conversando por uma API REST. Quando dois lados são independentes, surge a pergunta: **como o servidor sabe quem está fazendo cada requisição?**
+O InvestiGato é uma aplicação de gestão financeira com front-end em React + TypeScript e back-end em Node.js + Express, separados e conversando por uma API REST. Quando dois lados são independentes, surge a pergunta: **como o servidor sabe quem está fazendo cada requisição?**
 
 Resolvi com **JWT** (JSON Web Token) e senhas protegidas com **bcrypt**. Aqui vai o que eu fiz e por quê.
 
@@ -86,4 +86,4 @@ Todos os controladores chamam `next(error)`, e um middleware final transforma em
 
 Hash na senha, token assinado com validade, middleware para proteger rotas e validação no servidor. Com essas quatro peças, uma API simples já tem uma base de autenticação sólida, desde que os detalhes acima sejam levados a sério.
 
-Código no [repositório do Cash Manager](https://github.com/kaiquecerri/cashmanager).
+Código no [repositório do InvestiGato](https://github.com/kaiquecerri/investigato).

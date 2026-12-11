@@ -1,4 +1,4 @@
-No front-end do Cash Manager, várias partes da tela precisam do **saldo, das entradas e das saídas** do usuário: o cabeçalho, o gráfico de pizza, a lista de transações. Sempre que uma transação é criada, tudo isso precisa atualizar. Resolvi com a **Context API** do React e um **hook customizado**, em TypeScript.
+No front-end do InvestiGato, várias partes da tela precisam do **saldo, das entradas e das saídas** do usuário: o cabeçalho, o gráfico de pizza, a lista de transações. Sempre que uma transação é criada, tudo isso precisa atualizar. Resolvi com a **Context API** do React e um **hook customizado**, em TypeScript.
 
 ## O problema
 
@@ -100,4 +100,4 @@ Isso melhora a experiência (redirecionar ao login sem esperar um erro 401), mas
 3. Um hook customizado com erro claro evita bugs silenciosos.
 4. Ler o `exp` do JWT melhora a experiência, mas a segurança continua no servidor.
 
-Código no [repositório do Cash Manager](https://github.com/kaiquecerri/cashmanager).
+Código no [repositório do InvestiGato](https://github.com/kaiquecerri/investigato).
